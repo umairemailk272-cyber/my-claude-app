@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+<canvas id="c" width="512" height="512"></canvas>
+<script>
+let c=document.getElementById("c");
+let x=c.getContext("2d");
+x.fillStyle="#FFB703";
+x.fillRect(0,0,512,512);
+x.fillStyle="#D62828";
+x.beginPath();
+x.arc(256,256,220,0,Math.PI*2);
+x.fill();
+x.font="260px Arial";
+x.textAlign="center";
+x.textBaseline="middle";
+x.fillText("🍕",256,245);
+let a=document.createElement("a");
+a.download="icon-maskable-512.png";
+a.href=c.toDataURL("image/png");
+a.click();
+</script>
+</body>
+</html>

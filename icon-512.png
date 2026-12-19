@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+<canvas id="c" width="512" height="512"></canvas>
+<script>
+let c=document.getElementById("c");
+let x=c.getContext("2d");
+x.fillStyle="#E63946";
+x.fillRect(0,0,512,512);
+x.font="300px Arial";
+x.textAlign="center";
+x.fillText("🍕",256,330);
+x.fillStyle="white";
+x.font="bold 55px Arial";
+x.fillText("PIZZA CHEF",256,455);
+let a=document.createElement("a");
+a.download="icon-512.png";
+a.href=c.toDataURL("image/png");
+a.click();
+</script>
+</body>
+</html>
