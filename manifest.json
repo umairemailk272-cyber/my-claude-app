@@ -1,0 +1,19 @@
+
+{
+  "name": "Pizza Chef Game",
+  "short_name": "Pizza Chef",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#24150e",
+  "theme_color": "#a92e20",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
