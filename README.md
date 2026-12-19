@@ -1,2 +1,2 @@
-Pizza chief Game App
+pizza chief Game App
 my first android app
