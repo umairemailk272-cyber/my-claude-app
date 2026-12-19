@@ -1,24 +1,35 @@
 
 {
-  "id": "/",
+  "id": "/my-claude-app/",
   "name": "Pizza Chef Game",
   "short_name": "Pizza Chef",
+  "description": "Make delicious pizzas and become a master chef!",
   "start_url": "/my-claude-app/",
   "scope": "/my-claude-app/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#ff6600",
   "icons": [
     {
       "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
+
 
